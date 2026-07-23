@@ -515,3 +515,29 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .fab, .fab-ring { animation: none; }
 }
+
+.testimonials {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.testi-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.testi-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 300px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.testi-card p {
+  font-style: italic;
+  margin-bottom: 12px;
+}
